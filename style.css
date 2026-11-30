@@ -1,0 +1,248 @@
+/* ==========================================================
+   Site-wide styles. Colors are defined once here so they're
+   easy to change.
+   ========================================================== */
+
+:root {
+  --bg: #faf7f1;        /* warm off-white page background */
+  --accent: #709a5c;    /* logo green: top band, publication titles, links */
+  --accent-dark: #4f7340; /* darker green when hovering over a link */
+  --text: #111111;      /* titles and body text */
+  --muted: #848484;     /* grey details under each publication */
+  --rule: #e3ddd1;      /* thin divider lines */
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Lora', Georgia, serif;
+  font-size: 17px;
+  line-height: 1.6;
+  border-top: 5px solid var(--accent);   /* the thin band of color */
+}
+
+a { color: var(--text); text-decoration: none; }
+a:hover { color: var(--muted); }
+
+/* Small green links (e.g. "video") with a dotted underline */
+a.detail-link {
+  color: var(--accent);
+  border-bottom: 1px dotted var(--accent);
+}
+a.detail-link:hover { color: var(--accent-dark); border-bottom-color: var(--accent-dark); }
+
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+main { padding-bottom: 48px; }
+
+/* Footer line at the bottom of each page */
+.site-footer {
+  padding: 20px 0 40px;
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+/* ---------- Header: logo + tabs ---------- */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 0 20px;
+}
+
+.logo img {
+  display: block;
+  height: 100px;
+  width: auto;
+}
+
+.site-nav {
+  display: flex;
+  gap: 28px;
+  font-size: 1rem;
+}
+
+.site-nav a { color: var(--text); padding-bottom: 2px; }
+.site-nav a:hover { color: var(--accent); }
+.site-nav a.current { border-bottom: 2px solid var(--accent); }
+
+/* ---------- Home: about + photo ---------- */
+
+.about {
+  display: flex;
+  gap: 44px;
+  align-items: flex-start;
+  padding: 36px 0 20px;
+}
+
+.about-text { flex: 1; }
+.about-text p { margin: 0 0 1em; }
+.about-text a { border-bottom: 1px solid var(--rule); }
+.about-text a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+.about-links { font-size: 0.95rem; }
+
+.headshot {
+  flex: 0 0 240px;
+  width: 240px;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+}
+
+/* ---------- Section heading with "View all" on the right ---------- */
+
+.section-heading-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 36px 0 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.section-heading-row h2 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.view-all {
+  color: var(--muted);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+.view-all:hover { color: var(--text); }
+
+h1 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin: 36px 0 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+/* ---------- Publication entries ---------- */
+
+.pubs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pub { padding: 20px 0 4px; }
+
+.pub-title { font-size: 1rem; font-weight: 700; color: var(--accent); }
+.pub-title:hover { color: var(--accent-dark); }
+
+.pub-details {
+  color: var(--text);
+  font-size: 0.9em;
+  line-height: 1.5;
+  padding: 6px 0 0 1em;
+}
+
+.pub-details .venue { padding-top: 3px; }
+
+.pub-details .extra {
+  font-size: 0.85em;
+  padding-top: 4px;
+}
+
+/* ---------- Course pages (e.g. cs254.html) ---------- */
+
+.course { padding-top: 24px; }
+.course-sub { color: var(--muted); margin: 8px 0 0; }
+
+.info-row { display: flex; gap: 20px; padding: 4px 0; }
+.info-label { flex: 0 0 8em; color: var(--muted); }
+
+.course-list { list-style: none; margin: 0; padding: 0; }
+.course-list li { padding: 8px 0; }
+
+.item-details {
+  font-size: 0.9em;
+  line-height: 1.6;
+  padding: 4px 0 0 1em;
+}
+
+.course-note {
+  color: var(--muted);
+  font-size: 0.9em;
+  font-style: italic;
+  margin: 0 0 4px;
+}
+
+.course-subheading {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 24px 0 4px;
+}
+
+.bullets { margin: 4px 0 0; padding-left: 1.3em; }
+.bullets li { padding: 2px 0; }
+.bullets ul { padding-left: 1.3em; list-style-type: circle; }
+
+/* ---------- Teaching page ---------- */
+
+.preamble { margin: 24px 0 0; }
+
+.teach-heading {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 36px 0 8px;
+}
+
+.teach-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.teach-list li {
+  display: flex;
+  gap: 20px;
+  padding: 6px 0;
+}
+
+/* Second line under an entry, styled like the "with ..." line under a publication */
+.teach-list .aside {
+  font-size: 0.9em;
+  line-height: 1.5;
+  padding: 4px 0 0 1em;
+}
+
+.teach-list .when {
+  flex: 0 0 8em;
+  color: var(--muted);
+}
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .page { padding: 0 16px; }
+  .site-header { padding: 20px 0 12px; }
+  .logo img { height: 64px; }
+  .site-nav { gap: 18px; font-size: 0.95rem; }
+  .about { flex-direction: column-reverse; gap: 24px; padding-top: 20px; }
+  .headshot { width: 180px; flex-basis: auto; }
+  .teach-list li { flex-direction: column; gap: 0; }
+  .teach-list .when { flex-basis: auto; font-size: 0.9em; }
+  .info-row { flex-direction: column; gap: 0; }
+  .info-label { flex-basis: auto; font-size: 0.9em; }
+}

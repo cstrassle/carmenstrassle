@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS 254: Computational Complexity · Carmen Strassle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <main class="course">
+    <h1>CS 254: Computational Complexity</h1>
+    <p class="course-sub">Stanford University · Winter 2027</p>
+
+    <!-- ===== General information ===== -->
+    <h2 class="teach-heading">General Information</h2>
+    <div class="course-block">
+      <div class="info-row"><span class="info-label">Instructors</span><span>Carmen Strassle and Li-Yang Tan</span></div>
+      <div class="info-row"><span class="info-label">CAs</span><span>TBD</span></div>
+      <div class="info-row"><span class="info-label">Time</span><span>Mondays and Wednesdays, 3:00–4:20pm</span></div>
+      <div class="info-row"><span class="info-label">Office hours</span><span>Carmen’s OH: TBD<br>Li-Yang’s OH: TBD<br>CA office hours: TBD</span></div>
+    </div>
+
+    <!-- ===== Textbooks ===== -->
+    <h2 class="teach-heading">Textbooks</h2>
+    <ul class="course-list">
+      <li><a class="detail-link" href="https://theory.cs.princeton.edu/complexity/book.pdf">Computational Complexity: A Modern Approach</a>, by Sanjeev Arora and Boaz Barak.</li>
+      <li><a class="detail-link" href="https://www.math.ias.edu/avi/book">Mathematics and Computation</a>, by Avi Wigderson.</li>
+    </ul>
+
+    <!-- ===== Topics ===== -->
+    <h2 class="teach-heading" id="topics">List of Topics</h2>
+    <ul class="course-list">
+      <li>
+        <div class="item-title">Space Complexity</div>
+        <div class="item-details">
+          ST-connectivity and its role in space complexity<br>
+          Non-determinism in space complexity: Savitch’s theorem<br>
+          NL = coNL: Immerman-Szelepcsényi theorem
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Polynomial Hierarchy</div>
+        <div class="item-details">
+          P, NP, coNP, and friends<br>
+          NP ∩ coNP ≈ having a good characterization<br>
+          Efficient computation in a world where P = NP
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Randomized Complexity</div>
+        <div class="item-details">
+          Randomness as a resource. Does P = BPP?<br>
+          Randomness versus non-determinism<br>
+          Unique-SAT: Valiant-Vazirani theorem
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Non-Uniform Computation</div>
+        <div class="item-details">
+          Circuit complexity<br>
+          Randomness versus non-uniformity: Adelman’s theorem<br>
+          Small circuits for NP? Karp-Lipton theorem
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Interactive Proofs</div>
+        <div class="item-details">
+          Arthur and Merlin, and generalizations of NP<br>
+          Approximate counting: Goldwasser-Sipser theorem<br>
+          IP = PSPACE
+        </div>
+      </li>
+    </ul>
+
+    <!-- ===== Lecture schedule ===== -->
+    <h2 class="teach-heading" id="schedule">Lecture Schedule</h2>
+    <p class="course-note">(Will be updated as the quarter progresses. Supplementary material listed below each lecture.)</p>
+    <ul class="course-list">
+      <li>
+        <div class="item-title">Lecture 1: Course overview; the grand challenges of complexity theory</div>
+        <div class="item-details">
+          Chapter <a class="detail-link" href="https://www.math.ias.edu/files/mathandcomp.pdf#page=35">3.4</a> of Wigderson’s book: The P versus NP question, its meaning and importance<br>
+          <a class="detail-link" href="https://www.anilada.com/courses/15251s15/www/notes/godel-letter.pdf">Gödel’s 1956 letter to von Neumann</a>
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 2: CS154 recap</div>
+        <div class="item-details">
+          Chapter <a class="detail-link" href="https://www.math.ias.edu/files/mathandcomp.pdf#page=277">20.2</a> of Wigderson’s book: What is computation?<br>
+          Chapter <a class="detail-link" href="https://www.math.ias.edu/files/mathandcomp.pdf#page=282">20.4</a> of Wigderson’s book: The computational complexity lens on the sciences
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 3: Space complexity; Savitch’s theorem (AB §4.1–4.3)</div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 4: Nondeterministic space and NL-completeness of STCONN (AB §4.4)</div>
+        <div class="item-details">
+          <a class="detail-link" href="https://link.springer.com/chapter/10.1007/3-540-55808-X_10">The complexity of graph connectivity</a>, Avi Wigderson<br>
+          <a class="detail-link" href="https://dl.acm.org/citation.cfm?id=1391291">Undirected connectivity in log-space</a>, Omer Reingold
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 5: Immerman-Szelepcsényi theorem (AB §4.4)</div>
+        <div class="item-details">
+          <a class="detail-link" href="http://eatcs.org/index.php/component/content/article/513">1995 Gödel prize citation</a>
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 6: NP, coNP, and NP ∩ coNP (AB §2.6–2.7)</div>
+        <div class="item-details">
+          Chapter <a class="detail-link" href="https://www.math.ias.edu/files/mathandcomp.pdf#page=38">3.5</a> of Wigderson’s book: The class coNP, the NP versus coNP question, and efficient characterization<br>
+          Chapter <a class="detail-link" href="https://www.math.ias.edu/files/mathandcomp.pdf#page=72">6</a> of Wigderson’s book: Proof complexity<br>
+          <a class="detail-link" href="https://www.cs.toronto.edu/~toni/Papers/survey.ps">Propositional proof complexity: past, present, and future</a>, Paul Beame and Toniann Pitassi<br>
+          <a class="detail-link" href="https://www.youtube.com/watch?v=-_9sbSJz3-w">The limits of proof</a>, video of a talk by Paul Beame<br>
+          <a class="detail-link" href="http://www.birs.ca/events/2020/5-day-workshops/20w5144/videos/watch/202001200905-Beame.html">Proof complexity 2020</a>, video of a talk by Paul Beame
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 7: The polynomial hierarchy (AB §5)</div>
+        <div class="item-details">
+          <a class="detail-link" href="http://ovid.cs.depaul.edu/documents/phcom.pdf">Completeness in the polynomial-time hierarchy</a>, Marcus Schaefer and Chris Umans
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 8: P<sup>SAT</sup> and oracle Turing machines (AB §5)</div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 9: The power of randomness in computation (AB §7)</div>
+        <div class="item-details">
+          <a class="detail-link" href="https://www.math.ias.edu/files/mathandcomp.pdf#page=87">Chapter 7</a> of Wigderson’s book: Randomness in computation<br>
+          <a class="detail-link" href="https://simons.berkeley.edu/events/theoretically-speaking-avi-wigderson">Finding hay in haystacks: the power and limits of randomness</a>, video of a talk by Avi Wigderson<br>
+          <a class="detail-link" href="https://people.seas.harvard.edu/~salil/pseudorandomness/">Pseudorandomness</a>, monograph by Salil Vadhan
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 10: Randomized complexity. P versus BPP; NP versus BPP (AB §7)</div>
+        <div class="item-details">
+          <a class="detail-link" href="https://m-cacm.acm.org/magazines/2017/1/211100-pure-randomness-extracted-from-two-poor-sources/fulltext">Pure randomness extracted from two poor sources</a>, Don Monroe<br>
+          <a class="detail-link" href="https://theconversation.com/how-random-is-your-randomness-and-why-does-it-matter-59958">How random is your randomness, and why does it matter</a>, Eshan Chattopadhyay and David Zuckerman<br>
+          <a class="detail-link" href="https://simons.berkeley.edu/news/research-vignette-ramsey-graphs-and-error-explicit-2-source-extractors">Research Vignette: Ramsey graphs and the error of explicit 2-source extractors</a>, Amnon Ta-Shma
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 11: Non-uniform computation and circuit complexity (AB §6)</div>
+        <div class="item-details">
+          <a class="detail-link" href="https://www.math.ias.edu/files/mathandcomp.pdf#page=62">Chapter 5</a> of Wigderson’s book: Lower bounds, boolean circuits, and attacks on P vs. NP<br>
+          <a class="detail-link" href="https://www.scottaaronson.com/papers/pnp.pdf">P =? NP</a>, Scott Aaronson<br>
+          <a class="detail-link" href="http://people.csail.mit.edu/rrw/likelihoods.pdf">Some estimated likelihoods for computational complexity</a>, Ryan Williams
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 12: Relating P/poly to BPP and NP: Adelman’s theorem and the Karp-Lipton theorem (AB §6)</div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 13: Interactive proofs (AB §8)</div>
+        <div class="item-details">
+          <a class="detail-link" href="https://www.math.ias.edu/files/mathandcomp.pdf#page=124">Chapter 10</a> of Wigderson’s book: Randomness in proofs<br>
+          <a class="detail-link" href="https://www.youtube.com/watch?v=WSuUTLqqLIU">Proofs, Knowledge, and Computation</a>, video of a talk by Silvio Micali<br>
+          <a class="detail-link" href="https://courses.cs.washington.edu/courses/cse533/05au/pcp-history.pdf">A history of the PCP theorem</a>, Ryan O’Donnell<br>
+          <a class="detail-link" href="https://ieeexplore.ieee.org/document/113952">E-mail and the unexpected power of interaction</a>, László Babai<br>
+          <a class="detail-link" href="http://eatcs.org/index.php/component/content/article/515">1993 Gödel prize citation</a>, for Babai-Moran and Goldwasser-Micali-Rackoff
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 14: Interactive proof for #3SAT (AB §8)</div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 15: Arthur and Merlin</div>
+        <div class="item-details">
+          <a class="detail-link" href="http://www.msri.org/ext/larryg/images/05.jpg">Proof positive? Throw dinner parties with statistical confidence</a>, Larry Gonick
+        </div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 16: Goldwasser-Sipser AM protocol for approximate counting</div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 17: Unique-SAT and the Valiant-Vazirani theorem</div>
+      </li>
+      <li>
+        <div class="item-title">Lecture 18: Ask Me Anything</div>
+      </li>
+    </ul>
+
+    <!-- ===== Evaluation ===== -->
+    <h2 class="teach-heading">Evaluation</h2>
+    <p class="course-note">(Tentative; subject to change.)</p>
+    <ul class="bullets">
+      <li>4 problem sets (70%, weighted by total score per set)</li>
+      <li>Course project (30%)
+        <ul>
+          <li>Interim progress report (5%)</li>
+          <li>Final written report (15%)</li>
+          <li>Your peer evaluation report (10%)</li>
+        </ul>
+      </li>
+      <li>Class participation (Discretionary grade bump)</li>
+      <li>CR: ≥ 70% on 2 psets or ≥ 70% on Course project</li>
+    </ul>
+
+    <h3 class="course-subheading">Policies</h3>
+    <ul class="bullets">
+      <li>4 late days, ≤ 2 per pset, ≤ 1 for interim report, ≤ 1 for final report</li>
+      <li>Late days cannot be used for the peer evaluation report</li>
+      <li>Each late day counts towards each group member’s quota</li>
+      <li>Regrade requests must be submitted within 1 week</li>
+    </ul>
+
+    <!-- ===== Coursework schedule ===== -->
+    <h2 class="teach-heading">Coursework Schedule</h2>
+    <p class="course-note">(Tentative; subject to change.)</p>
+    <ul class="bullets">
+      <li>Pset 1 due: Wed of Week 3, 3pm</li>
+      <li>Pset 2 due: Wed of Week 5, 3pm</li>
+      <li>Pset 3 due: Wed of Week 7, 3pm</li>
+      <li>Pset 4 due: Wed of Week 9, 3pm</li>
+      <li>Course project
+        <ul>
+          <li>Project proposal due: Wed of Week 6, 3pm</li>
+          <li>Interim progress report due: Wed of Week 8, 3pm</li>
+          <li>Final written report due: Wed of Week 10, 3pm</li>
+          <li>Your peer evaluation report due: Wed of Week 11, 3pm</li>
+        </ul>
+      </li>
+    </ul>
+
+    <!-- ===== Accessibility ===== -->
+    <h2 class="teach-heading">Accessibility</h2>
+    <p>Students seeking disability-related accommodations should contact the <a class="detail-link" href="https://oae.stanford.edu">Office of Accessible Education</a>, which can provide an accommodation letter. Please email your letter to Carmen and Li-Yang.</p>
+  </main>
+
+  <footer class="site-footer">Carmen Strassle | CS 254</footer>
+
+</div>
+</body>
+</html>

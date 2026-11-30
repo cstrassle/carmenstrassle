@@ -1,0 +1,8 @@
+# Private or source files that should never go on GitHub
+/IMG_2689.JPEG
+/logo.png
+/website-talks/
+/.claude/
+*.docx
+~$*
+.DS_Store
